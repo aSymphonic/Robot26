@@ -86,6 +86,7 @@ public class QuestNavSubsystem extends SubsystemBase {
                 SmartDashboard.getBoolean(Constants.SmartDashboardKeys.QUEST_TRACKING, false) &&
                 !questAgainstWall()) {
             return true;
+
         } else {
             return false;
         }
