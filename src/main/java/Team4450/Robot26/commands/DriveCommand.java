@@ -194,6 +194,7 @@ public class DriveCommand extends Command {
             //     rotation = rotation * 0.6;
             // }
 
+            // HUB TRACK DRIVE COMMAND
             drivebase.drive(throttle, strafe, rotation);
             return;
         } else {
@@ -213,7 +214,8 @@ public class DriveCommand extends Command {
             // rotation = Util.squareInput(rotation);
             // rotation = Math.pow(rotation, 5);
 
-            drivebase.drive(throttle*0.3, strafe*0.3, rotation*0.3);
+            // NORMAL DRIVE COMMAND
+            drivebase.drive(throttle*SmartDashboard.getNumber(Constants.SmartDashboardKeys.SAFE_SPEED_CHANGER, 1.0), strafe*SmartDashboard.getNumber(Constants.SmartDashboardKeys.SAFE_SPEED_CHANGER, 1.0), rotation*SmartDashboard.getNumber(Constants.SmartDashboardKeys.SAFE_SPEED_CHANGER, 1.0));
             return;
         }
     }

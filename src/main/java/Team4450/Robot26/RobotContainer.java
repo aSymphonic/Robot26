@@ -183,6 +183,8 @@ public class RobotContainer {
         SmartDashboard.putNumber(Constants.SmartDashboardKeys.HEADING_D, Constants.ROBOT_HEADING_KD);
         SmartDashboard.putBoolean(Constants.SmartDashboardKeys.HEADING_PID_TOGGLE, Constants.HUB_TRACKING);
 
+        SmartDashboard.putNumber(Constants.SmartDashboardKeys.SAFE_SPEED_CHANGER, 1.0);
+
         // Create any persistent commands.
 
         // Set any subsystem Default commands.

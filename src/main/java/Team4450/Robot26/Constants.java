@@ -340,6 +340,7 @@ public final class Constants {
         public static final String BUMP_HAPPENED = "Bump Happened";
         public static final String DISTANCE_BOX = "Distance Box";
         public static final String OUTSIDE_FIELD = "Outside Field";
+        public static final String SAFE_SPEED_CHANGER = "Drive Speed Reduction";
 
         // Drive Limit PID
         public static final String LIMIT_KP = "Limit P";
