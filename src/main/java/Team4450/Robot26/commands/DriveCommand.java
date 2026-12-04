@@ -213,7 +213,7 @@ public class DriveCommand extends Command {
             // rotation = Util.squareInput(rotation);
             // rotation = Math.pow(rotation, 5);
 
-            drivebase.drive(throttle, strafe, rotation);
+            drivebase.drive(throttle*0.3, strafe*0.3, rotation*0.3);
             return;
         }
     }
